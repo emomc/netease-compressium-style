@@ -1,0 +1,29 @@
+{
+    "format_version":  2,
+    "header":  {
+                   "description":  "Textures and localized names for 9-tier compression blocks. Supported materials: Stone, Cobblestone, Deepslate, Cobbled Deepslate, Gravel, Sand, Dirt, Clay, Coal Block, Copper Block, Iron Block, Gold Block, Lapis Lazuli Block, Redstone Block, Diamond Block, Emerald Block, Netherite Block, Netherrack, Quartz Block, End Stone.",
+                   "min_engine_version":  [
+                                              1,
+                                              21,
+                                              40
+                                          ],
+                   "name":  "Compressium Style - Resources",
+                   "uuid":  "711325d9-350c-4337-bc30-736d330c5525",
+                   "version":  [
+                                   1,
+                                   0,
+                                   9
+                               ]
+               },
+    "modules":  [
+                    {
+                        "type":  "resources",
+                        "uuid":  "30e9363b-e4c1-4ee1-a4bb-eb7a38012286",
+                        "version":  [
+                                        1,
+                                        0,
+                                        9
+                                    ]
+                    }
+                ]
+}

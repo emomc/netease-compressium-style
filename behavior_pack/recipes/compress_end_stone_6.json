@@ -1,0 +1,31 @@
+{
+    "format_version":  "1.21.40",
+    "minecraft:recipe_shaped":  {
+                                    "description":  {
+                                                        "identifier":  "wmcmcemogdkchjysb:compress_end_stone_6"
+                                                    },
+                                    "tags":  [
+                                                 "crafting_table"
+                                             ],
+                                    "group":  "compressium_end_end_stone",
+                                    "unlock":  [
+                                                   {
+                                                       "item":  "wmcmcemogdkchjysb:compressium_end_stone_5"
+                                                   }
+                                               ],
+                                    "pattern":  [
+                                                    "###",
+                                                    "###",
+                                                    "###"
+                                                ],
+                                    "key":  {
+                                                "#":  {
+                                                          "item":  "wmcmcemogdkchjysb:compressium_end_stone_5"
+                                                      }
+                                            },
+                                    "result":  {
+                                                   "item":  "wmcmcemogdkchjysb:compressium_end_stone_6",
+                                                   "count":  1
+                                               }
+                                }
+}

@@ -1,0 +1,26 @@
+{
+    "format_version":  "1.21.40",
+    "minecraft:recipe_shapeless":  {
+                                       "description":  {
+                                                           "identifier":  "wmcmcemogdkchjysb:uncompress_quartz_4"
+                                                       },
+                                       "tags":  [
+                                                    "crafting_table"
+                                                ],
+                                       "group":  "compressium_nether_quartz",
+                                       "unlock":  [
+                                                      {
+                                                          "item":  "wmcmcemogdkchjysb:compressium_quartz_4"
+                                                      }
+                                                  ],
+                                       "ingredients":  [
+                                                           {
+                                                               "item":  "wmcmcemogdkchjysb:compressium_quartz_4"
+                                                           }
+                                                       ],
+                                       "result":  {
+                                                      "item":  "wmcmcemogdkchjysb:compressium_quartz_3",
+                                                      "count":  9
+                                                  }
+                                   }
+}

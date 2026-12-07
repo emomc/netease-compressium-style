@@ -1,0 +1,26 @@
+{
+    "format_version":  "1.21.40",
+    "minecraft:recipe_shapeless":  {
+                                       "description":  {
+                                                           "identifier":  "wmcmcemogdkchjysb:uncompress_gravel_7"
+                                                       },
+                                       "tags":  [
+                                                    "crafting_table"
+                                                ],
+                                       "group":  "compressium_stone_gravel",
+                                       "unlock":  [
+                                                      {
+                                                          "item":  "wmcmcemogdkchjysb:compressium_gravel_7"
+                                                      }
+                                                  ],
+                                       "ingredients":  [
+                                                           {
+                                                               "item":  "wmcmcemogdkchjysb:compressium_gravel_7"
+                                                           }
+                                                       ],
+                                       "result":  {
+                                                      "item":  "wmcmcemogdkchjysb:compressium_gravel_6",
+                                                      "count":  9
+                                                  }
+                                   }
+}

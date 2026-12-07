@@ -1,0 +1,31 @@
+{
+    "format_version":  "1.21.40",
+    "minecraft:recipe_shaped":  {
+                                    "description":  {
+                                                        "identifier":  "wmcmcemogdkchjysb:compress_diamond_8"
+                                                    },
+                                    "tags":  [
+                                                 "crafting_table"
+                                             ],
+                                    "group":  "compressium_minerals_diamond",
+                                    "unlock":  [
+                                                   {
+                                                       "item":  "wmcmcemogdkchjysb:compressium_diamond_7"
+                                                   }
+                                               ],
+                                    "pattern":  [
+                                                    "###",
+                                                    "###",
+                                                    "###"
+                                                ],
+                                    "key":  {
+                                                "#":  {
+                                                          "item":  "wmcmcemogdkchjysb:compressium_diamond_7"
+                                                      }
+                                            },
+                                    "result":  {
+                                                   "item":  "wmcmcemogdkchjysb:compressium_diamond_8",
+                                                   "count":  1
+                                               }
+                                }
+}

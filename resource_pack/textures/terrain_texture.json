@@ -1,0 +1,548 @@
+{
+    "resource_pack_name":  "compressium_style",
+    "texture_name":  "atlas.terrain",
+    "padding":  8,
+    "num_mip_levels":  4,
+    "texture_data":  {
+                         "ci_stone_1":  {
+                                            "textures":  "textures/blocks/compressium/composite_stone_1"
+                                        },
+                         "ci_stone_2":  {
+                                            "textures":  "textures/blocks/compressium/composite_stone_2"
+                                        },
+                         "ci_stone_3":  {
+                                            "textures":  "textures/blocks/compressium/composite_stone_3"
+                                        },
+                         "ci_stone_4":  {
+                                            "textures":  "textures/blocks/compressium/composite_stone_4"
+                                        },
+                         "ci_stone_5":  {
+                                            "textures":  "textures/blocks/compressium/composite_stone_5"
+                                        },
+                         "ci_stone_6":  {
+                                            "textures":  "textures/blocks/compressium/composite_stone_6"
+                                        },
+                         "ci_stone_7":  {
+                                            "textures":  "textures/blocks/compressium/composite_stone_7"
+                                        },
+                         "ci_stone_8":  {
+                                            "textures":  "textures/blocks/compressium/composite_stone_8"
+                                        },
+                         "ci_stone_9":  {
+                                            "textures":  "textures/blocks/compressium/composite_stone_9"
+                                        },
+                         "ci_cobblestone_1":  {
+                                                  "textures":  "textures/blocks/compressium/composite_cobblestone_1"
+                                              },
+                         "ci_cobblestone_2":  {
+                                                  "textures":  "textures/blocks/compressium/composite_cobblestone_2"
+                                              },
+                         "ci_cobblestone_3":  {
+                                                  "textures":  "textures/blocks/compressium/composite_cobblestone_3"
+                                              },
+                         "ci_cobblestone_4":  {
+                                                  "textures":  "textures/blocks/compressium/composite_cobblestone_4"
+                                              },
+                         "ci_cobblestone_5":  {
+                                                  "textures":  "textures/blocks/compressium/composite_cobblestone_5"
+                                              },
+                         "ci_cobblestone_6":  {
+                                                  "textures":  "textures/blocks/compressium/composite_cobblestone_6"
+                                              },
+                         "ci_cobblestone_7":  {
+                                                  "textures":  "textures/blocks/compressium/composite_cobblestone_7"
+                                              },
+                         "ci_cobblestone_8":  {
+                                                  "textures":  "textures/blocks/compressium/composite_cobblestone_8"
+                                              },
+                         "ci_cobblestone_9":  {
+                                                  "textures":  "textures/blocks/compressium/composite_cobblestone_9"
+                                              },
+                         "ci_deepslate_1":  {
+                                                "textures":  "textures/blocks/compressium/composite_deepslate_1"
+                                            },
+                         "ci_deepslate_2":  {
+                                                "textures":  "textures/blocks/compressium/composite_deepslate_2"
+                                            },
+                         "ci_deepslate_3":  {
+                                                "textures":  "textures/blocks/compressium/composite_deepslate_3"
+                                            },
+                         "ci_deepslate_4":  {
+                                                "textures":  "textures/blocks/compressium/composite_deepslate_4"
+                                            },
+                         "ci_deepslate_5":  {
+                                                "textures":  "textures/blocks/compressium/composite_deepslate_5"
+                                            },
+                         "ci_deepslate_6":  {
+                                                "textures":  "textures/blocks/compressium/composite_deepslate_6"
+                                            },
+                         "ci_deepslate_7":  {
+                                                "textures":  "textures/blocks/compressium/composite_deepslate_7"
+                                            },
+                         "ci_deepslate_8":  {
+                                                "textures":  "textures/blocks/compressium/composite_deepslate_8"
+                                            },
+                         "ci_deepslate_9":  {
+                                                "textures":  "textures/blocks/compressium/composite_deepslate_9"
+                                            },
+                         "ci_cobbled_deepslate_1":  {
+                                                        "textures":  "textures/blocks/compressium/composite_cobbled_deepslate_1"
+                                                    },
+                         "ci_cobbled_deepslate_2":  {
+                                                        "textures":  "textures/blocks/compressium/composite_cobbled_deepslate_2"
+                                                    },
+                         "ci_cobbled_deepslate_3":  {
+                                                        "textures":  "textures/blocks/compressium/composite_cobbled_deepslate_3"
+                                                    },
+                         "ci_cobbled_deepslate_4":  {
+                                                        "textures":  "textures/blocks/compressium/composite_cobbled_deepslate_4"
+                                                    },
+                         "ci_cobbled_deepslate_5":  {
+                                                        "textures":  "textures/blocks/compressium/composite_cobbled_deepslate_5"
+                                                    },
+                         "ci_cobbled_deepslate_6":  {
+                                                        "textures":  "textures/blocks/compressium/composite_cobbled_deepslate_6"
+                                                    },
+                         "ci_cobbled_deepslate_7":  {
+                                                        "textures":  "textures/blocks/compressium/composite_cobbled_deepslate_7"
+                                                    },
+                         "ci_cobbled_deepslate_8":  {
+                                                        "textures":  "textures/blocks/compressium/composite_cobbled_deepslate_8"
+                                                    },
+                         "ci_cobbled_deepslate_9":  {
+                                                        "textures":  "textures/blocks/compressium/composite_cobbled_deepslate_9"
+                                                    },
+                         "ci_gravel_1":  {
+                                             "textures":  "textures/blocks/compressium/composite_gravel_1"
+                                         },
+                         "ci_gravel_2":  {
+                                             "textures":  "textures/blocks/compressium/composite_gravel_2"
+                                         },
+                         "ci_gravel_3":  {
+                                             "textures":  "textures/blocks/compressium/composite_gravel_3"
+                                         },
+                         "ci_gravel_4":  {
+                                             "textures":  "textures/blocks/compressium/composite_gravel_4"
+                                         },
+                         "ci_gravel_5":  {
+                                             "textures":  "textures/blocks/compressium/composite_gravel_5"
+                                         },
+                         "ci_gravel_6":  {
+                                             "textures":  "textures/blocks/compressium/composite_gravel_6"
+                                         },
+                         "ci_gravel_7":  {
+                                             "textures":  "textures/blocks/compressium/composite_gravel_7"
+                                         },
+                         "ci_gravel_8":  {
+                                             "textures":  "textures/blocks/compressium/composite_gravel_8"
+                                         },
+                         "ci_gravel_9":  {
+                                             "textures":  "textures/blocks/compressium/composite_gravel_9"
+                                         },
+                         "ci_sand_1":  {
+                                           "textures":  "textures/blocks/compressium/composite_sand_1"
+                                       },
+                         "ci_sand_2":  {
+                                           "textures":  "textures/blocks/compressium/composite_sand_2"
+                                       },
+                         "ci_sand_3":  {
+                                           "textures":  "textures/blocks/compressium/composite_sand_3"
+                                       },
+                         "ci_sand_4":  {
+                                           "textures":  "textures/blocks/compressium/composite_sand_4"
+                                       },
+                         "ci_sand_5":  {
+                                           "textures":  "textures/blocks/compressium/composite_sand_5"
+                                       },
+                         "ci_sand_6":  {
+                                           "textures":  "textures/blocks/compressium/composite_sand_6"
+                                       },
+                         "ci_sand_7":  {
+                                           "textures":  "textures/blocks/compressium/composite_sand_7"
+                                       },
+                         "ci_sand_8":  {
+                                           "textures":  "textures/blocks/compressium/composite_sand_8"
+                                       },
+                         "ci_sand_9":  {
+                                           "textures":  "textures/blocks/compressium/composite_sand_9"
+                                       },
+                         "ci_dirt_1":  {
+                                           "textures":  "textures/blocks/compressium/composite_dirt_1"
+                                       },
+                         "ci_dirt_2":  {
+                                           "textures":  "textures/blocks/compressium/composite_dirt_2"
+                                       },
+                         "ci_dirt_3":  {
+                                           "textures":  "textures/blocks/compressium/composite_dirt_3"
+                                       },
+                         "ci_dirt_4":  {
+                                           "textures":  "textures/blocks/compressium/composite_dirt_4"
+                                       },
+                         "ci_dirt_5":  {
+                                           "textures":  "textures/blocks/compressium/composite_dirt_5"
+                                       },
+                         "ci_dirt_6":  {
+                                           "textures":  "textures/blocks/compressium/composite_dirt_6"
+                                       },
+                         "ci_dirt_7":  {
+                                           "textures":  "textures/blocks/compressium/composite_dirt_7"
+                                       },
+                         "ci_dirt_8":  {
+                                           "textures":  "textures/blocks/compressium/composite_dirt_8"
+                                       },
+                         "ci_dirt_9":  {
+                                           "textures":  "textures/blocks/compressium/composite_dirt_9"
+                                       },
+                         "ci_clay_1":  {
+                                           "textures":  "textures/blocks/compressium/composite_clay_1"
+                                       },
+                         "ci_clay_2":  {
+                                           "textures":  "textures/blocks/compressium/composite_clay_2"
+                                       },
+                         "ci_clay_3":  {
+                                           "textures":  "textures/blocks/compressium/composite_clay_3"
+                                       },
+                         "ci_clay_4":  {
+                                           "textures":  "textures/blocks/compressium/composite_clay_4"
+                                       },
+                         "ci_clay_5":  {
+                                           "textures":  "textures/blocks/compressium/composite_clay_5"
+                                       },
+                         "ci_clay_6":  {
+                                           "textures":  "textures/blocks/compressium/composite_clay_6"
+                                       },
+                         "ci_clay_7":  {
+                                           "textures":  "textures/blocks/compressium/composite_clay_7"
+                                       },
+                         "ci_clay_8":  {
+                                           "textures":  "textures/blocks/compressium/composite_clay_8"
+                                       },
+                         "ci_clay_9":  {
+                                           "textures":  "textures/blocks/compressium/composite_clay_9"
+                                       },
+                         "ci_coal_1":  {
+                                           "textures":  "textures/blocks/compressium/composite_coal_1"
+                                       },
+                         "ci_coal_2":  {
+                                           "textures":  "textures/blocks/compressium/composite_coal_2"
+                                       },
+                         "ci_coal_3":  {
+                                           "textures":  "textures/blocks/compressium/composite_coal_3"
+                                       },
+                         "ci_coal_4":  {
+                                           "textures":  "textures/blocks/compressium/composite_coal_4"
+                                       },
+                         "ci_coal_5":  {
+                                           "textures":  "textures/blocks/compressium/composite_coal_5"
+                                       },
+                         "ci_coal_6":  {
+                                           "textures":  "textures/blocks/compressium/composite_coal_6"
+                                       },
+                         "ci_coal_7":  {
+                                           "textures":  "textures/blocks/compressium/composite_coal_7"
+                                       },
+                         "ci_coal_8":  {
+                                           "textures":  "textures/blocks/compressium/composite_coal_8"
+                                       },
+                         "ci_coal_9":  {
+                                           "textures":  "textures/blocks/compressium/composite_coal_9"
+                                       },
+                         "ci_copper_1":  {
+                                             "textures":  "textures/blocks/compressium/composite_copper_1"
+                                         },
+                         "ci_copper_2":  {
+                                             "textures":  "textures/blocks/compressium/composite_copper_2"
+                                         },
+                         "ci_copper_3":  {
+                                             "textures":  "textures/blocks/compressium/composite_copper_3"
+                                         },
+                         "ci_copper_4":  {
+                                             "textures":  "textures/blocks/compressium/composite_copper_4"
+                                         },
+                         "ci_copper_5":  {
+                                             "textures":  "textures/blocks/compressium/composite_copper_5"
+                                         },
+                         "ci_copper_6":  {
+                                             "textures":  "textures/blocks/compressium/composite_copper_6"
+                                         },
+                         "ci_copper_7":  {
+                                             "textures":  "textures/blocks/compressium/composite_copper_7"
+                                         },
+                         "ci_copper_8":  {
+                                             "textures":  "textures/blocks/compressium/composite_copper_8"
+                                         },
+                         "ci_copper_9":  {
+                                             "textures":  "textures/blocks/compressium/composite_copper_9"
+                                         },
+                         "ci_iron_1":  {
+                                           "textures":  "textures/blocks/compressium/composite_iron_1"
+                                       },
+                         "ci_iron_2":  {
+                                           "textures":  "textures/blocks/compressium/composite_iron_2"
+                                       },
+                         "ci_iron_3":  {
+                                           "textures":  "textures/blocks/compressium/composite_iron_3"
+                                       },
+                         "ci_iron_4":  {
+                                           "textures":  "textures/blocks/compressium/composite_iron_4"
+                                       },
+                         "ci_iron_5":  {
+                                           "textures":  "textures/blocks/compressium/composite_iron_5"
+                                       },
+                         "ci_iron_6":  {
+                                           "textures":  "textures/blocks/compressium/composite_iron_6"
+                                       },
+                         "ci_iron_7":  {
+                                           "textures":  "textures/blocks/compressium/composite_iron_7"
+                                       },
+                         "ci_iron_8":  {
+                                           "textures":  "textures/blocks/compressium/composite_iron_8"
+                                       },
+                         "ci_iron_9":  {
+                                           "textures":  "textures/blocks/compressium/composite_iron_9"
+                                       },
+                         "ci_gold_1":  {
+                                           "textures":  "textures/blocks/compressium/composite_gold_1"
+                                       },
+                         "ci_gold_2":  {
+                                           "textures":  "textures/blocks/compressium/composite_gold_2"
+                                       },
+                         "ci_gold_3":  {
+                                           "textures":  "textures/blocks/compressium/composite_gold_3"
+                                       },
+                         "ci_gold_4":  {
+                                           "textures":  "textures/blocks/compressium/composite_gold_4"
+                                       },
+                         "ci_gold_5":  {
+                                           "textures":  "textures/blocks/compressium/composite_gold_5"
+                                       },
+                         "ci_gold_6":  {
+                                           "textures":  "textures/blocks/compressium/composite_gold_6"
+                                       },
+                         "ci_gold_7":  {
+                                           "textures":  "textures/blocks/compressium/composite_gold_7"
+                                       },
+                         "ci_gold_8":  {
+                                           "textures":  "textures/blocks/compressium/composite_gold_8"
+                                       },
+                         "ci_gold_9":  {
+                                           "textures":  "textures/blocks/compressium/composite_gold_9"
+                                       },
+                         "ci_lapis_1":  {
+                                            "textures":  "textures/blocks/compressium/composite_lapis_1"
+                                        },
+                         "ci_lapis_2":  {
+                                            "textures":  "textures/blocks/compressium/composite_lapis_2"
+                                        },
+                         "ci_lapis_3":  {
+                                            "textures":  "textures/blocks/compressium/composite_lapis_3"
+                                        },
+                         "ci_lapis_4":  {
+                                            "textures":  "textures/blocks/compressium/composite_lapis_4"
+                                        },
+                         "ci_lapis_5":  {
+                                            "textures":  "textures/blocks/compressium/composite_lapis_5"
+                                        },
+                         "ci_lapis_6":  {
+                                            "textures":  "textures/blocks/compressium/composite_lapis_6"
+                                        },
+                         "ci_lapis_7":  {
+                                            "textures":  "textures/blocks/compressium/composite_lapis_7"
+                                        },
+                         "ci_lapis_8":  {
+                                            "textures":  "textures/blocks/compressium/composite_lapis_8"
+                                        },
+                         "ci_lapis_9":  {
+                                            "textures":  "textures/blocks/compressium/composite_lapis_9"
+                                        },
+                         "ci_redstone_1":  {
+                                               "textures":  "textures/blocks/compressium/composite_redstone_1"
+                                           },
+                         "ci_redstone_2":  {
+                                               "textures":  "textures/blocks/compressium/composite_redstone_2"
+                                           },
+                         "ci_redstone_3":  {
+                                               "textures":  "textures/blocks/compressium/composite_redstone_3"
+                                           },
+                         "ci_redstone_4":  {
+                                               "textures":  "textures/blocks/compressium/composite_redstone_4"
+                                           },
+                         "ci_redstone_5":  {
+                                               "textures":  "textures/blocks/compressium/composite_redstone_5"
+                                           },
+                         "ci_redstone_6":  {
+                                               "textures":  "textures/blocks/compressium/composite_redstone_6"
+                                           },
+                         "ci_redstone_7":  {
+                                               "textures":  "textures/blocks/compressium/composite_redstone_7"
+                                           },
+                         "ci_redstone_8":  {
+                                               "textures":  "textures/blocks/compressium/composite_redstone_8"
+                                           },
+                         "ci_redstone_9":  {
+                                               "textures":  "textures/blocks/compressium/composite_redstone_9"
+                                           },
+                         "ci_diamond_1":  {
+                                              "textures":  "textures/blocks/compressium/composite_diamond_1"
+                                          },
+                         "ci_diamond_2":  {
+                                              "textures":  "textures/blocks/compressium/composite_diamond_2"
+                                          },
+                         "ci_diamond_3":  {
+                                              "textures":  "textures/blocks/compressium/composite_diamond_3"
+                                          },
+                         "ci_diamond_4":  {
+                                              "textures":  "textures/blocks/compressium/composite_diamond_4"
+                                          },
+                         "ci_diamond_5":  {
+                                              "textures":  "textures/blocks/compressium/composite_diamond_5"
+                                          },
+                         "ci_diamond_6":  {
+                                              "textures":  "textures/blocks/compressium/composite_diamond_6"
+                                          },
+                         "ci_diamond_7":  {
+                                              "textures":  "textures/blocks/compressium/composite_diamond_7"
+                                          },
+                         "ci_diamond_8":  {
+                                              "textures":  "textures/blocks/compressium/composite_diamond_8"
+                                          },
+                         "ci_diamond_9":  {
+                                              "textures":  "textures/blocks/compressium/composite_diamond_9"
+                                          },
+                         "ci_emerald_1":  {
+                                              "textures":  "textures/blocks/compressium/composite_emerald_1"
+                                          },
+                         "ci_emerald_2":  {
+                                              "textures":  "textures/blocks/compressium/composite_emerald_2"
+                                          },
+                         "ci_emerald_3":  {
+                                              "textures":  "textures/blocks/compressium/composite_emerald_3"
+                                          },
+                         "ci_emerald_4":  {
+                                              "textures":  "textures/blocks/compressium/composite_emerald_4"
+                                          },
+                         "ci_emerald_5":  {
+                                              "textures":  "textures/blocks/compressium/composite_emerald_5"
+                                          },
+                         "ci_emerald_6":  {
+                                              "textures":  "textures/blocks/compressium/composite_emerald_6"
+                                          },
+                         "ci_emerald_7":  {
+                                              "textures":  "textures/blocks/compressium/composite_emerald_7"
+                                          },
+                         "ci_emerald_8":  {
+                                              "textures":  "textures/blocks/compressium/composite_emerald_8"
+                                          },
+                         "ci_emerald_9":  {
+                                              "textures":  "textures/blocks/compressium/composite_emerald_9"
+                                          },
+                         "ci_netherite_1":  {
+                                                "textures":  "textures/blocks/compressium/composite_netherite_1"
+                                            },
+                         "ci_netherite_2":  {
+                                                "textures":  "textures/blocks/compressium/composite_netherite_2"
+                                            },
+                         "ci_netherite_3":  {
+                                                "textures":  "textures/blocks/compressium/composite_netherite_3"
+                                            },
+                         "ci_netherite_4":  {
+                                                "textures":  "textures/blocks/compressium/composite_netherite_4"
+                                            },
+                         "ci_netherite_5":  {
+                                                "textures":  "textures/blocks/compressium/composite_netherite_5"
+                                            },
+                         "ci_netherite_6":  {
+                                                "textures":  "textures/blocks/compressium/composite_netherite_6"
+                                            },
+                         "ci_netherite_7":  {
+                                                "textures":  "textures/blocks/compressium/composite_netherite_7"
+                                            },
+                         "ci_netherite_8":  {
+                                                "textures":  "textures/blocks/compressium/composite_netherite_8"
+                                            },
+                         "ci_netherite_9":  {
+                                                "textures":  "textures/blocks/compressium/composite_netherite_9"
+                                            },
+                         "ci_netherrack_1":  {
+                                                 "textures":  "textures/blocks/compressium/composite_netherrack_1"
+                                             },
+                         "ci_netherrack_2":  {
+                                                 "textures":  "textures/blocks/compressium/composite_netherrack_2"
+                                             },
+                         "ci_netherrack_3":  {
+                                                 "textures":  "textures/blocks/compressium/composite_netherrack_3"
+                                             },
+                         "ci_netherrack_4":  {
+                                                 "textures":  "textures/blocks/compressium/composite_netherrack_4"
+                                             },
+                         "ci_netherrack_5":  {
+                                                 "textures":  "textures/blocks/compressium/composite_netherrack_5"
+                                             },
+                         "ci_netherrack_6":  {
+                                                 "textures":  "textures/blocks/compressium/composite_netherrack_6"
+                                             },
+                         "ci_netherrack_7":  {
+                                                 "textures":  "textures/blocks/compressium/composite_netherrack_7"
+                                             },
+                         "ci_netherrack_8":  {
+                                                 "textures":  "textures/blocks/compressium/composite_netherrack_8"
+                                             },
+                         "ci_netherrack_9":  {
+                                                 "textures":  "textures/blocks/compressium/composite_netherrack_9"
+                                             },
+                         "ci_quartz_1":  {
+                                             "textures":  "textures/blocks/compressium/composite_quartz_1"
+                                         },
+                         "ci_quartz_2":  {
+                                             "textures":  "textures/blocks/compressium/composite_quartz_2"
+                                         },
+                         "ci_quartz_3":  {
+                                             "textures":  "textures/blocks/compressium/composite_quartz_3"
+                                         },
+                         "ci_quartz_4":  {
+                                             "textures":  "textures/blocks/compressium/composite_quartz_4"
+                                         },
+                         "ci_quartz_5":  {
+                                             "textures":  "textures/blocks/compressium/composite_quartz_5"
+                                         },
+                         "ci_quartz_6":  {
+                                             "textures":  "textures/blocks/compressium/composite_quartz_6"
+                                         },
+                         "ci_quartz_7":  {
+                                             "textures":  "textures/blocks/compressium/composite_quartz_7"
+                                         },
+                         "ci_quartz_8":  {
+                                             "textures":  "textures/blocks/compressium/composite_quartz_8"
+                                         },
+                         "ci_quartz_9":  {
+                                             "textures":  "textures/blocks/compressium/composite_quartz_9"
+                                         },
+                         "ci_end_stone_1":  {
+                                                "textures":  "textures/blocks/compressium/composite_end_stone_1"
+                                            },
+                         "ci_end_stone_2":  {
+                                                "textures":  "textures/blocks/compressium/composite_end_stone_2"
+                                            },
+                         "ci_end_stone_3":  {
+                                                "textures":  "textures/blocks/compressium/composite_end_stone_3"
+                                            },
+                         "ci_end_stone_4":  {
+                                                "textures":  "textures/blocks/compressium/composite_end_stone_4"
+                                            },
+                         "ci_end_stone_5":  {
+                                                "textures":  "textures/blocks/compressium/composite_end_stone_5"
+                                            },
+                         "ci_end_stone_6":  {
+                                                "textures":  "textures/blocks/compressium/composite_end_stone_6"
+                                            },
+                         "ci_end_stone_7":  {
+                                                "textures":  "textures/blocks/compressium/composite_end_stone_7"
+                                            },
+                         "ci_end_stone_8":  {
+                                                "textures":  "textures/blocks/compressium/composite_end_stone_8"
+                                            },
+                         "ci_end_stone_9":  {
+                                                "textures":  "textures/blocks/compressium/composite_end_stone_9"
+                                            }
+                     }
+}

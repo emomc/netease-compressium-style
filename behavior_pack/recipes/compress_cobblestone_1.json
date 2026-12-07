@@ -1,0 +1,31 @@
+{
+    "format_version":  "1.21.40",
+    "minecraft:recipe_shaped":  {
+                                    "description":  {
+                                                        "identifier":  "wmcmcemogdkchjysb:compress_cobblestone_1"
+                                                    },
+                                    "tags":  [
+                                                 "crafting_table"
+                                             ],
+                                    "group":  "compressium_stone_cobblestone",
+                                    "unlock":  [
+                                                   {
+                                                       "item":  "minecraft:cobblestone"
+                                                   }
+                                               ],
+                                    "pattern":  [
+                                                    "###",
+                                                    "###",
+                                                    "###"
+                                                ],
+                                    "key":  {
+                                                "#":  {
+                                                          "item":  "minecraft:cobblestone"
+                                                      }
+                                            },
+                                    "result":  {
+                                                   "item":  "wmcmcemogdkchjysb:compressium_cobblestone_1",
+                                                   "count":  1
+                                               }
+                                }
+}

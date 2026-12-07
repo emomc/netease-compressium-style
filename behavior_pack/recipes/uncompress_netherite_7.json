@@ -1,0 +1,26 @@
+{
+    "format_version":  "1.21.40",
+    "minecraft:recipe_shapeless":  {
+                                       "description":  {
+                                                           "identifier":  "wmcmcemogdkchjysb:uncompress_netherite_7"
+                                                       },
+                                       "tags":  [
+                                                    "crafting_table"
+                                                ],
+                                       "group":  "compressium_minerals_netherite",
+                                       "unlock":  [
+                                                      {
+                                                          "item":  "wmcmcemogdkchjysb:compressium_netherite_7"
+                                                      }
+                                                  ],
+                                       "ingredients":  [
+                                                           {
+                                                               "item":  "wmcmcemogdkchjysb:compressium_netherite_7"
+                                                           }
+                                                       ],
+                                       "result":  {
+                                                      "item":  "wmcmcemogdkchjysb:compressium_netherite_6",
+                                                      "count":  9
+                                                  }
+                                   }
+}

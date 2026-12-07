@@ -1,0 +1,33 @@
+{
+    "resource_pack_name":  "compressium_style",
+    "texture_name":  "atlas.items",
+    "texture_data":  {
+                         "wmcmcemogdkchjysb:compressium_badge_1":  {
+                                                                       "textures":  "textures/ui/compressium/badge_1"
+                                                                   },
+                         "wmcmcemogdkchjysb:compressium_badge_2":  {
+                                                                       "textures":  "textures/ui/compressium/badge_2"
+                                                                   },
+                         "wmcmcemogdkchjysb:compressium_badge_3":  {
+                                                                       "textures":  "textures/ui/compressium/badge_3"
+                                                                   },
+                         "wmcmcemogdkchjysb:compressium_badge_4":  {
+                                                                       "textures":  "textures/ui/compressium/badge_4"
+                                                                   },
+                         "wmcmcemogdkchjysb:compressium_badge_5":  {
+                                                                       "textures":  "textures/ui/compressium/badge_5"
+                                                                   },
+                         "wmcmcemogdkchjysb:compressium_badge_6":  {
+                                                                       "textures":  "textures/ui/compressium/badge_6"
+                                                                   },
+                         "wmcmcemogdkchjysb:compressium_badge_7":  {
+                                                                       "textures":  "textures/ui/compressium/badge_7"
+                                                                   },
+                         "wmcmcemogdkchjysb:compressium_badge_8":  {
+                                                                       "textures":  "textures/ui/compressium/badge_8"
+                                                                   },
+                         "wmcmcemogdkchjysb:compressium_badge_9":  {
+                                                                       "textures":  "textures/ui/compressium/badge_9"
+                                                                   }
+                     }
+}

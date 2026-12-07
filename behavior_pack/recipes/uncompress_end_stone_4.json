@@ -1,0 +1,26 @@
+{
+    "format_version":  "1.21.40",
+    "minecraft:recipe_shapeless":  {
+                                       "description":  {
+                                                           "identifier":  "wmcmcemogdkchjysb:uncompress_end_stone_4"
+                                                       },
+                                       "tags":  [
+                                                    "crafting_table"
+                                                ],
+                                       "group":  "compressium_end_end_stone",
+                                       "unlock":  [
+                                                      {
+                                                          "item":  "wmcmcemogdkchjysb:compressium_end_stone_4"
+                                                      }
+                                                  ],
+                                       "ingredients":  [
+                                                           {
+                                                               "item":  "wmcmcemogdkchjysb:compressium_end_stone_4"
+                                                           }
+                                                       ],
+                                       "result":  {
+                                                      "item":  "wmcmcemogdkchjysb:compressium_end_stone_3",
+                                                      "count":  9
+                                                  }
+                                   }
+}

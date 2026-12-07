@@ -1,0 +1,26 @@
+{
+    "format_version":  "1.21.40",
+    "minecraft:recipe_shapeless":  {
+                                       "description":  {
+                                                           "identifier":  "wmcmcemogdkchjysb:uncompress_netherrack_3"
+                                                       },
+                                       "tags":  [
+                                                    "crafting_table"
+                                                ],
+                                       "group":  "compressium_nether_netherrack",
+                                       "unlock":  [
+                                                      {
+                                                          "item":  "wmcmcemogdkchjysb:compressium_netherrack_3"
+                                                      }
+                                                  ],
+                                       "ingredients":  [
+                                                           {
+                                                               "item":  "wmcmcemogdkchjysb:compressium_netherrack_3"
+                                                           }
+                                                       ],
+                                       "result":  {
+                                                      "item":  "wmcmcemogdkchjysb:compressium_netherrack_2",
+                                                      "count":  9
+                                                  }
+                                   }
+}

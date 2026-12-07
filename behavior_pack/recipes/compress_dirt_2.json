@@ -1,0 +1,31 @@
+{
+    "format_version":  "1.21.40",
+    "minecraft:recipe_shaped":  {
+                                    "description":  {
+                                                        "identifier":  "wmcmcemogdkchjysb:compress_dirt_2"
+                                                    },
+                                    "tags":  [
+                                                 "crafting_table"
+                                             ],
+                                    "group":  "compressium_earth_dirt",
+                                    "unlock":  [
+                                                   {
+                                                       "item":  "wmcmcemogdkchjysb:compressium_dirt_1"
+                                                   }
+                                               ],
+                                    "pattern":  [
+                                                    "###",
+                                                    "###",
+                                                    "###"
+                                                ],
+                                    "key":  {
+                                                "#":  {
+                                                          "item":  "wmcmcemogdkchjysb:compressium_dirt_1"
+                                                      }
+                                            },
+                                    "result":  {
+                                                   "item":  "wmcmcemogdkchjysb:compressium_dirt_2",
+                                                   "count":  1
+                                               }
+                                }
+}

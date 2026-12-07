@@ -1,0 +1,26 @@
+{
+    "format_version":  "1.21.40",
+    "minecraft:block":  {
+                            "description":  {
+                                                "identifier":  "wmcmcemogdkchjysb:compressium_emerald_4",
+                                                "category":  "compressium"
+                                            },
+                            "components":  {
+                                               "minecraft:geometry":  "geometry.full_block",
+                                               "minecraft:material_instances":  {
+                                                                                    "base":  {
+                                                                                                 "texture":  "ci_emerald_4",
+                                                                                                 "render_method":  "opaque"
+                                                                                             }
+                                                                                },
+                                               "minecraft:destructible_by_mining":  {
+                                                                                        "seconds_to_destroy":  1.5
+                                                                                    },
+                                               "minecraft:destructible_by_explosion":  {
+                                                                                           "explosion_resistance":  6
+                                                                                       },
+                                               "minecraft:friction":  0.6,
+                                               "minecraft:loot":  "loot_tables/blocks/compressium_emerald_4.json"
+                                           }
+                        }
+}

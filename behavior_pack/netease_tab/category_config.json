@@ -1,0 +1,10 @@
+{
+    "category":  [
+                     {
+                         "name":  "compressium",
+                         "labelText":  "itemCategory.name.compressium",
+                         "icon":  "textures/ui/compressium_tab",
+                         "sort_by_identifier":  false
+                     }
+                 ]
+}
